@@ -1,5 +1,3 @@
-## Using Trezor with Actilectrum
-
 Open your Actilectrum and go to menu *File -> New/Restore*
 
 Type in a new wallet name as your Trezor will be treated as a separate wallet.
